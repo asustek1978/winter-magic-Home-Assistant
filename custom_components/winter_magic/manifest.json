@@ -1,0 +1,20 @@
+{
+  "domain": "winter_magic",
+  "name": "Winter Magic",
+  "version": "1.0.0",
+  "codeowners": [
+    "@asustek1978"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/asustek1978/winter-magic-Home-Assistant",
+  "issue_tracker": "https://github.com/asustek1978/winter-magic-Home-Assistant/issues",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [],
+  "single_config_entry": true
+}

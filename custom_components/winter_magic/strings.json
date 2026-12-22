@@ -1,0 +1,112 @@
+{
+  "title": "Winter Magic",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Winter Magic",
+        "description": "Enable the local seasonal decoration integration. All effects can be changed or disabled later."
+      }
+    },
+    "abort": {
+      "already_configured": "Winter Magic is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Winter Magic settings",
+        "description": "Changes apply to open browsers automatically. Dates use MM-DD; both dates are included.",
+        "data": {
+          "enabled": "Master switch",
+          "garland": "Garland",
+          "snow": "Additional snowfall",
+          "fir": "Fir branches",
+          "desktop": "Desktop",
+          "mobile": "Mobile and tablets",
+          "seasonal": "Seasonal schedule",
+          "brightness": "Brightness",
+          "speed": "Animation speed",
+          "size": "Bulb size",
+          "spacing": "Bulb spacing",
+          "effect": "Garland effect",
+          "start_date": "Season start (MM-DD)",
+          "end_date": "Season end (MM-DD)"
+        }
+      }
+    },
+    "error": {
+      "invalid_date": "Enter a valid date in MM-DD format."
+    }
+  },
+  "selector": {
+    "effect": {
+      "options": {
+        "rainbow": "Smooth rainbow",
+        "wave": "Running wave",
+        "twinkle": "Soft twinkle",
+        "breathing": "Breathing",
+        "classic": "Classic multicolor",
+        "warm": "Warm white",
+        "static": "Static rainbow"
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "enabled": {
+        "name": "Master switch"
+      },
+      "garland": {
+        "name": "Garland"
+      },
+      "snow": {
+        "name": "Additional snowfall"
+      },
+      "fir": {
+        "name": "Fir branches"
+      },
+      "desktop": {
+        "name": "Desktop"
+      },
+      "mobile": {
+        "name": "Mobile and tablets"
+      },
+      "seasonal": {
+        "name": "Seasonal schedule"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Brightness"
+      },
+      "speed": {
+        "name": "Animation speed"
+      },
+      "size": {
+        "name": "Bulb size"
+      },
+      "spacing": {
+        "name": "Bulb spacing"
+      }
+    },
+    "select": {
+      "effect": {
+        "name": "Garland effect",
+        "state": {
+          "rainbow": "Smooth rainbow",
+          "wave": "Running wave",
+          "twinkle": "Soft twinkle",
+          "breathing": "Breathing",
+          "classic": "Classic multicolor",
+          "warm": "Warm white",
+          "static": "Static rainbow"
+        }
+      }
+    },
+    "binary_sensor": {
+      "active": {
+        "name": "Season active"
+      }
+    }
+  }
+}
